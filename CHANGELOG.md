@@ -1,3 +1,9 @@
+# v1.6.1
+##  08/16/2026
+
+1. [](#improved)
+   * Declare compatibility with Grav 1.7 and Grav 2.0.
+
 # v1.6.0
 ##  04/18/2023
 
